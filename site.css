@@ -1,5 +1,7 @@
 @font-face { font-family: "Lilita One"; src: url(fonts/lilita0.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Nunito"; src: url(fonts/nunito0.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: "ZP Jua"; src: url(fonts/jua-ko.woff2) format("woff2"); unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7A3; font-display: swap; }
+@font-face { font-family: "ZP Pretendard"; src: url(fonts/pretendard-ko.woff2) format("woff2"); font-weight: 100 900; unicode-range: U+1100-11FF, U+3130-318F, U+AC00-D7A3; font-display: swap; }
 
 :root {
   --dough: #FFF7E8;
@@ -8,8 +10,8 @@
   --cheddar: #F4B41A;
   --basil: #2E7D4F;
   --kraft: #E9D3A8;
-  --display: "Lilita One", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  --body: "Nunito", "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --display: "Lilita One", "ZP Jua", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --body: "Nunito", "ZP Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -24,7 +26,7 @@ body.ko { word-break: keep-all; }
 img { max-width: 100%; display: block; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.05; margin: 0; letter-spacing: .5px; }
-body.ko h1, body.ko h2, body.ko h3 { font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight: 900; letter-spacing: -1px; }
+body.ko h1, body.ko h2, body.ko h3 { letter-spacing: 0; line-height: 1.15; }
 
 /* top bar */
 .top {
@@ -80,7 +82,7 @@ body.ko .hero h1 { font-size: clamp(38px, 5vw, 60px); line-height: 1.12; }
   border: 4px double var(--tomato); background: rgba(255,247,232,.92); transform: rotate(12deg);
 }
 .stamp b { font: 400 22px/1 var(--display); display: block; margin-top: 2px; }
-body.ko .stamp b { font-family: inherit; font-weight: 900; font-size: 19px; }
+body.ko .stamp b { font-size: 19px; }
 .stage { position: relative; align-self: end; display: flex; justify-content: center; padding-bottom: 22px; }
 .mark-pd { width: min(560px, 100%); height: auto; transform: rotate(-2deg); filter: drop-shadow(5px 7px 0 rgba(35,27,23,.45)); }
 .pup { position: absolute; bottom: 0; width: clamp(120px, 13vw, 190px); height: auto; filter: drop-shadow(4px 6px 0 rgba(35,27,23,.35)); }
