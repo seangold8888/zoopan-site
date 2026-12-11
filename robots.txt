@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://zoopan.app/sitemap.xml
+
+#DaumWebMasterTool:268b71a8aa28e5ecfd4a1da963965826b8fea1d70ab422c4f5ce7441643a30d2:B5EkreSpcB4xXMZcGTwTDQ==
